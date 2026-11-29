@@ -1,8 +1,8 @@
 # Claude Code Spinner Verbs Collection
 
-A curated collection of **6,465 spinner verbs** for [Claude Code](https://docs.anthropic.com/en/docs/claude-code). These display in the spinner while Claude is working.
+A curated collection of **6,463 spinner verbs** for [Claude Code](https://docs.anthropic.com/en/docs/claude-code). These display in the spinner while Claude is working.
 
-**185 built-in defaults** + **6,280 additional verbs** across 157 themed categories.
+**185 built-in defaults** + **6,278 additional verbs** across 157 themed categories.
 
 ## How to Add Verbs
 
@@ -75,7 +75,6 @@ Short, themed verbs — one or two words that replace the default spinner text.
 - [Aviation / Pilot (11)](#aviation--pilot-11)
 - [Back to the Future (10)](#back-to-the-future-10)
 - [Bee-themed (11)](#bee-themed-11)
-- [Gaming - bad behavior (40)](#gaming---bad-behavior-40)
 - [The Big Lebowski (50)](#the-big-lebowski-50)
 - [Biology / Evolution (11)](#biology--evolution-11)
 - [Board Games (11)](#board-games-11)
@@ -99,7 +98,8 @@ Short, themed verbs — one or two words that replace the default spinner text.
 - [Firefighter (11)](#firefighter-11)
 - [Food (14)](#food-14)
 - [Futurama (43)](#futurama-43)
-- [Gaming (11)](#gaming-11)
+- [Gaming (15)](#gaming-15)
+- [Gaming / Bad Gaming Behavior (34)](#gaming--bad-gaming-behavior-34)
 - [Gardening / Botanical (11)](#gardening--botanical-11)
 - [Gen-Z (48)](#gen-z-48)
 - [Geology (11)](#geology-11)
@@ -4467,20 +4467,24 @@ Planet Express deliveries, Hypnotoad worship, and 31st-century bureaucracy. Good
 </details>
 
 
-### Gaming (11)
+### Gaming (15)
 
 | Verb |
 |------|
 | Buffing |
 | Button-mashing |
 | Farming loot |
+| Grinding |
 | Hunting glitches |
+| Kiting |
 | Leveling-up |
 | Looting |
+| Luring |
 | Nerfing |
 | No-scoping |
 | Pushing pixels |
 | Respawning |
+| Rushing |
 | Speedrunning |
 
 <details>
@@ -4490,20 +4494,24 @@ Planet Express deliveries, Hypnotoad worship, and 31st-century bureaucracy. Good
 "Buffing",
 "Button-mashing",
 "Farming loot",
+"Grinding",
 "Hunting glitches",
+"Kiting",
 "Leveling-up",
 "Looting",
+"Luring",
 "Nerfing",
 "No-scoping",
 "Pushing pixels",
 "Respawning",
+"Rushing",
 "Speedrunning"
 ```
 
 </details>
 
 
-### Gaming - bad behavior (40)
+### Gaming / Bad Gaming Behavior (34)
 
 | Verb |
 |------|
@@ -4519,16 +4527,11 @@ Planet Express deliveries, Hypnotoad worship, and 31st-century bureaucracy. Good
 | Duping |
 | Editing saves |
 | Exploiting |
-| Farming |
 | Farming gold |
-| Gold farming |
 | Gold selling |
 | Griefing |
-| Grinding |
 | Hacking |
 | Kill stealing |
-| Kiting |
-| Luring |
 | Maphacking |
 | Metagaming |
 | Multiboxing |
@@ -4537,9 +4540,8 @@ Planet Express deliveries, Hypnotoad worship, and 31st-century bureaucracy. Good
 | Powerleveling |
 | Ragequitting |
 | Real money trading |
-| Rushing |
 | Sandbagging |
-| Save scumming |
+| Save-scumming |
 | Scamming |
 | Smurfing |
 | Spamming |
@@ -4564,16 +4566,11 @@ Planet Express deliveries, Hypnotoad worship, and 31st-century bureaucracy. Good
 "Duping",
 "Editing saves",
 "Exploiting",
-"Farming",
 "Farming gold",
-"Gold farming",
 "Gold selling",
 "Griefing",
-"Grinding",
 "Hacking",
 "Kill stealing",
-"Kiting",
-"Luring",
 "Maphacking",
 "Metagaming",
 "Multiboxing",
@@ -4582,9 +4579,8 @@ Planet Express deliveries, Hypnotoad worship, and 31st-century bureaucracy. Good
 "Powerleveling",
 "Ragequitting",
 "Real money trading",
-"Rushing",
 "Sandbagging",
-"Save scumming",
+"Save-scumming",
 "Scamming",
 "Smurfing",
 "Spamming",

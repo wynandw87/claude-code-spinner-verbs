@@ -33,6 +33,11 @@ def slug(title):
     return re.sub(r"[^a-z0-9 \-]", "", title.lower()).replace(" ", "-")
 
 
+def toc_key(name):
+    """Sort key for the table of contents, which files "The Matrix" under M."""
+    return re.sub(r"^the ", "", name.casefold())
+
+
 def is_verb_row(lines, i):
     """A table row that is not the header (the row just above the |---| line)."""
     if not lines[i].startswith("| "):
@@ -159,7 +164,7 @@ def main():
         as_phrases = name.endswith("Phrases") or "--phrases" in sys.argv
         entry = f"- [{name} ({actual[name]})](#{slug(f'{name} ({actual[name]})')})"
         rows = [i for i in toc_rows if (i > phrases_at) == as_phrases]
-        after = [i for i in rows if TOC.match(lines[i]).group(1).casefold() > name.casefold()]
+        after = [i for i in rows if toc_key(TOC.match(lines[i]).group(1)) > toc_key(name)]
         at = after[0] if after else rows[-1] + 1
         lines.insert(at, entry)
         toc_rows = [i + (i >= at) for i in toc_rows] + [at]
