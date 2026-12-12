@@ -1,8 +1,8 @@
 # Claude Code Spinner Verbs Collection
 
-A curated collection of **6,463 spinner verbs** for [Claude Code](https://docs.anthropic.com/en/docs/claude-code). These display in the spinner while Claude is working.
+A curated collection of **6,481 spinner verbs** for [Claude Code](https://docs.anthropic.com/en/docs/claude-code). These display in the spinner while Claude is working.
 
-**185 built-in defaults** + **6,278 additional verbs** across 157 themed categories.
+**185 built-in defaults** + **6,296 additional verbs** across 158 themed categories.
 
 ## How to Add Verbs
 
@@ -15105,5 +15105,6 @@ But first, a word from our sponsor — for when Claude is following a 2013 tutor
 "Circling the Gorguntepalya flyover for an exit",
 "Testing suspension on Sarjapur Road"
 ```
+
 </details>
 
