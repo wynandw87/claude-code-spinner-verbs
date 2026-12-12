@@ -220,6 +220,7 @@ Full sentences and phrases — longer, more expressive spinner text with persona
 - [Twitch Phrases (92)](#twitch-phrases-92)
 - [Vibe Check (110)](#vibe-check-110)
 - [YouTube Phrases (78)](#youtube-phrases-78)
+- [Bengaluru Techie Commuting to Office (18)](#bengaluru-techie-commuting-to-office-18)
 
 ### 1960s Hippie (11)
 
@@ -15057,3 +15058,52 @@ But first, a word from our sponsor — for when Claude is following a 2013 tutor
 ```
 
 </details>
+
+### Bengaluru Techie Commuting to Office (18)
+ 
+| Verb |
+|----|
+| Idling in world-class gridlock at SilkBoard |
+| Crawling over Marathalli Bridge|
+| Queueing along Outer Ring Road |
+| Slaloming around Bellandur trenches |
+| Braking for surprise potholes |
+| Waiting through signal cycles at Tin Factory |
+| Recalculating around permanent roadworks at Ejipura |
+| Wading through flooded underpasses |
+| Detouring around the last detour |
+| Sharing one lane with everyone |
+| Stalling at a green light near Sony World Signal |
+| Climbing over unfinished sidewalks at Koramangala |
+| Threading through barricaded lanes on Hebbal Flyover |
+| Driving into another bottleneck |
+| Advancing one car-length per hour at KR-Puram |
+| Following the missing lane markings near Electronic City |
+| Circling the Gorguntepalya flyover for an exit |
+| Testing suspension on Sarjapur Road |
+
+<details>
+<summary>Copy as list</summary>
+
+```
+"Idling in world-class gridlock at SilkBoard",
+"Crawling over Marathalli Bridge",
+"Queueing along Outer Ring Road",
+"Slaloming around Bellandur trenches",
+"Braking for surprise potholes",
+"Waiting through signal cycles at Tin Factory",
+"Recalculating around permanent roadworks at Ejipura",
+"Wading through flooded underpasses",
+"Detouring around the last detour",
+"Sharing one lane with everyone",
+"Stalling at a green light near Sony World Signal",
+"Climbing over unfinished sidewalks at Koramangala",
+"Threading through barricaded lanes on Hebbal Flyover",
+"Driving into another bottleneck",
+"Advancing one car-length per hour at KR-Puram",
+"Following the missing lane markings near Electronic City",
+"Circling the Gorguntepalya flyover for an exit",
+"Testing suspension on Sarjapur Road"
+```
+</details>
+
