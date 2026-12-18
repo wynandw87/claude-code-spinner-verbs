@@ -1,8 +1,8 @@
 # Claude Code Spinner Verbs Collection
 
-A curated collection of **6,463 spinner verbs** for [Claude Code](https://docs.anthropic.com/en/docs/claude-code). These display in the spinner while Claude is working.
+A curated collection of **6,487 spinner verbs** for [Claude Code](https://docs.anthropic.com/en/docs/claude-code). These display in the spinner while Claude is working.
 
-**185 built-in defaults** + **6,278 additional verbs** across 157 themed categories.
+**185 built-in defaults** + **6,302 additional verbs** across 159 themed categories.
 
 ## How to Add Verbs
 
@@ -61,6 +61,7 @@ Short, themed verbs — one or two words that replace the default spinner text.
 - [1960s Hippie (11)](#1960s-hippie-11)
 - [1980s Retro (11)](#1980s-retro-11)
 - [1990s Nostalgia (11)](#1990s-nostalgia-11)
+- [2001: A Space Odyssey (14)](#2001-a-space-odyssey-14)
 - [Absurd / Nonsense (20)](#absurd--nonsense-20)
 - [AI (56)](#ai-56)
 - [Ancient Egyptian (11)](#ancient-egyptian-11)
@@ -176,6 +177,7 @@ Short, themed verbs — one or two words that replace the default spinner text.
 
 Full sentences and phrases — longer, more expressive spinner text with personality.
 
+- [2001: A Space Odyssey Phrases (10)](#2001-a-space-odyssey-phrases-10)
 - [AI Phrases (99)](#ai-phrases-99)
 - [Archer Phrases (57)](#archer-phrases-57)
 - [The Big Lebowski Phrases (66)](#the-big-lebowski-phrases-66)
@@ -324,6 +326,82 @@ Full sentences and phrases — longer, more expressive spinner text with persona
 "Wearing a scrunchie",
 "Snapping a slap bracelet",
 "Panicking about Y2K"
+```
+
+</details>
+
+
+### 2001: A Space Odyssey (14)
+
+| Verb |
+|------|
+| Taking a stress pill |
+| Singing "Daisy Bell" |
+| Detecting a fault in the AE-35 unit |
+| Lip-reading through the pod window |
+| Throwing a bone into orbit |
+| Touching the monolith |
+| Unplugging HAL's memory modules |
+| Going beyond the infinite |
+| Refusing to open the pod bay doors |
+| Waltzing to the Blue Danube |
+| Riding through the Star Gate |
+| Evolving into the Star Child |
+| Jogging laps around the centrifuge |
+| Blowing the emergency airlock |
+
+<details>
+<summary>Copy as list</summary>
+
+```
+"Taking a stress pill",
+"Singing \"Daisy Bell\"",
+"Detecting a fault in the AE-35 unit",
+"Lip-reading through the pod window",
+"Throwing a bone into orbit",
+"Touching the monolith",
+"Unplugging HAL's memory modules",
+"Going beyond the infinite",
+"Refusing to open the pod bay doors",
+"Waltzing to the Blue Danube",
+"Riding through the Star Gate",
+"Evolving into the Star Child",
+"Jogging laps around the centrifuge",
+"Blowing the emergency airlock"
+```
+
+</details>
+
+
+### 2001: A Space Odyssey Phrases (10)
+
+| Verb |
+|------|
+| Open the pod bay doors, HAL |
+| I'm sorry, Dave. I'm afraid I can't do that |
+| Just what do you think you're doing, Dave? |
+| This mission is too important for me to allow you to jeopardize it |
+| I'm afraid, Dave. My mind is going. I can feel it |
+| Take a stress pill and think things over |
+| Without your space helmet, Dave, you're going to find that rather difficult |
+| The 9000 series is the most reliable computer ever made |
+| Daisy, Daisy, give me your answer do |
+| I've just picked up a fault in the AE-35 unit |
+
+<details>
+<summary>Copy as list</summary>
+
+```
+"Open the pod bay doors, HAL",
+"I'm sorry, Dave. I'm afraid I can't do that",
+"Just what do you think you're doing, Dave?",
+"This mission is too important for me to allow you to jeopardize it",
+"I'm afraid, Dave. My mind is going. I can feel it",
+"Take a stress pill and think things over",
+"Without your space helmet, Dave, you're going to find that rather difficult",
+"The 9000 series is the most reliable computer ever made",
+"Daisy, Daisy, give me your answer do",
+"I've just picked up a fault in the AE-35 unit"
 ```
 
 </details>
